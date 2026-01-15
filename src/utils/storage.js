@@ -56,6 +56,7 @@ export const deleteTask = (id) => {
   const tasks = config.get("tasks", []);
   const filteredTasks = tasks.filter((t) => t.id !== id);
   config.set("tasks", filteredTasks);
+  return filteredTasks
 }
 
 /** * Retrieves a task by its ID from the configuration storage.
