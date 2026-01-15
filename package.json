@@ -1,0 +1,26 @@
+{
+  "name": "@mahz23/taskflow-cli",
+  "version": "1.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.2",
+    "conf": "^15.0.2",
+    "dayjs": "^1.11.19"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.2",
+    "jest": "^30.2.0"
+  },
+  "bin": {
+    "taskflow": "./src/index.js"
+  },
+  "type": "module"
+}
